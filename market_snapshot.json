@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-06T09:18:49.566641Z",
+  "generated_at": "2026-12-07T09:50:15.845509Z",
   "indices": [
     {
       "code": "000300",
       "name": "沪深300",
       "group": "huijin",
-      "close": 4005.79,
-      "date": "2026-12-04",
+      "close": 3994.11,
+      "date": "2026-12-07",
       "high_250d": 5059.66,
-      "drawdown_pct": -20.83,
+      "drawdown_pct": -21.06,
       "zone": "buy",
       "status": "ok"
     },
@@ -16,10 +16,10 @@
       "code": "000016",
       "name": "上证50",
       "group": "huijin",
-      "close": 2822.7,
-      "date": "2026-12-04",
+      "close": 2822.08,
+      "date": "2026-12-07",
       "high_250d": 3158.76,
-      "drawdown_pct": -10.64,
+      "drawdown_pct": -10.66,
       "zone": "watch",
       "status": "ok"
     },
@@ -27,10 +27,10 @@
       "code": "000688",
       "name": "科创50",
       "group": "huijin",
-      "close": 1361.08,
-      "date": "2026-12-04",
+      "close": 1328.37,
+      "date": "2026-12-07",
       "high_250d": 2207.86,
-      "drawdown_pct": -38.35,
+      "drawdown_pct": -39.83,
       "zone": "buy",
       "status": "ok"
     },
@@ -49,11 +49,11 @@
       "code": "000001",
       "name": "上证指数",
       "group": "major",
-      "close": 3618.69,
-      "date": "2026-12-04",
+      "close": 3600.62,
+      "date": "2026-12-07",
       "high_250d": 4242.57,
-      "drawdown_pct": -14.71,
-      "zone": "watch",
+      "drawdown_pct": -15.13,
+      "zone": "buy",
       "status": "ok"
     },
     {
