@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:11:35.730138Z",
+  "generated_at": "2026-12-19T14:26:52.837082Z",
   "indices": [
     {
       "code": "000300",
@@ -82,10 +82,10 @@
       "code": ".INX",
       "name": "标普500",
       "group": "major",
-      "close": 7196.6,
-      "date": "2026-12-17",
+      "close": 7301.33,
+      "date": "2026-12-18",
       "high_250d": 7818.93,
-      "drawdown_pct": -7.96,
+      "drawdown_pct": -6.62,
       "zone": "neutral",
       "status": "ok"
     },
@@ -93,21 +93,21 @@
       "code": ".IXIC",
       "name": "纳斯达克",
       "group": "major",
-      "close": 24420.18,
-      "date": "2026-12-17",
+      "close": 24888.18,
+      "date": "2026-12-18",
       "high_250d": 27599.79,
-      "drawdown_pct": -11.52,
-      "zone": "watch",
+      "drawdown_pct": -9.82,
+      "zone": "neutral",
       "status": "ok"
     },
     {
       "code": ".DJI",
       "name": "道琼斯",
       "group": "major",
-      "close": 48973.79,
-      "date": "2026-12-17",
+      "close": 49574.63,
+      "date": "2026-12-18",
       "high_250d": 54349.12,
-      "drawdown_pct": -9.89,
+      "drawdown_pct": -8.78,
       "zone": "neutral",
       "status": "ok"
     }
